@@ -58,6 +58,7 @@ Parse the received document, re-validate, convert it to whatever format your bac
 * [**en16931-purifier**](https://github.com/phax/en16931-purifier) — reduce the received document to the EN 16931 core message so the back-office only sees standardized content
 * [**kaltblut**](https://github.com/phax/kaltblut) — extract embedded XML from hybrid ZUGFeRD / Factur-X PDF invoices (useful when such invoices arrive alongside Peppol traffic)
 * [**phlox**](https://github.com/phax/phlox) — render the received EN 16931 invoice (UBL or CII) as HTML, PDF or plain text for humans
+* [**peppol-bis-to-zugferd**](https://github.com/phax/peppol-bis-to-zugferd) — turn a received Peppol BIS Billing 3 UBL document into a ZUGFeRD / Factur-X hybrid invoice (profile XRECHNUNG) for a back-office or recipient that expects a PDF
 
 ## Outside the corners — network infrastructure
 
